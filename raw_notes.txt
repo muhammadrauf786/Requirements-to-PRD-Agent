@@ -1,0 +1,6 @@
+We need a new feature for the app where users can upload a profile picture.
+It should support JPG and PNG, max size 5MB.
+Also, when they upload it, we should show a little preview circle.
+If it fails, show a red error text.
+Oh, and this needs to connect to the AWS S3 backend we already built.
+Mobile app needs it too, but just iOS for now. Android later.
